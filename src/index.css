@@ -1,0 +1,55 @@
+:root {
+  --primary-color: #60a5fa;
+  /* Soft Blue */
+  --primary-hover: #3b82f6;
+  --secondary-color: #f472b6;
+  /* Soft Pink */
+  --accent-color: #fbbf24;
+  /* Warm Yellow */
+  --background-color: #fdf2f8;
+  /* Very light pinkish background */
+  --text-color: #4b5563;
+  --white: #ffffff;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-800: #1f2937;
+  --radius: 1rem;
+  /* More rounded corners */
+}
+
+* {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Global Button Styles */
+button {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Add a bouncy animation to buttons on hover */
+button:hover {
+  transform: translateY(-2px);
+}

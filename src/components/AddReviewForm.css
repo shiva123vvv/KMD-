@@ -1,0 +1,60 @@
+.add-review-form {
+    background-color: var(--gray-100);
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 3rem;
+}
+
+.add-review-form h3 {
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.star-rating-input {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.star-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    color: var(--gray-200);
+    transition: transform 0.1s;
+}
+
+.star-btn:hover {
+    transform: scale(1.1);
+}
+
+.star-btn.active {
+    color: #fbbf24;
+}
+
+.submit-review-btn {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.submit-review-btn:hover {
+    background-color: var(--gray-800);
+}
+
+.add-review-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--gray-200);
+    border-radius: 4px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.add-review-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
